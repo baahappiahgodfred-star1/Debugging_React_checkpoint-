@@ -81,3 +81,6 @@ After debugging:
 ## Conclusion
 
 This checkpoint helped me understand how React Developer Tools can be used to inspect components, analyze state and props, identify issues, and improve application stability. The debugging process allowed me to fix several frontend and backend integration problems and ensure the application functions correctly.
+
+## Author
+**Godfred APPIAH BAAH**
